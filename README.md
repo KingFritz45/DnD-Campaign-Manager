@@ -64,7 +64,7 @@ The original four tables and relationships are retained. SQLite uses ISO date st
 
 Run `python -m unittest -v test_crud` using the virtual environment's Python. All eight converted integration tests passed in a Linux development environment. GitHub Actions is configured to run them on Windows, macOS and Linux after upload. GUI testing and packaged releases remain pending.
 
-### Development Challenge: Windows Smart App Control
+## Development Challenge: Windows Smart App Control
 
 During the transition from a Python source application to a standalone executable, PyInstaller successfully generated the Windows application. However, Windows Smart App Control prevented the unsigned executable from launching.
 
