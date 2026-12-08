@@ -64,6 +64,16 @@ The original four tables and relationships are retained. SQLite uses ISO date st
 
 Run `python -m unittest -v test_crud` using the virtual environment's Python. All eight converted integration tests passed in a Linux development environment. GitHub Actions is configured to run them on Windows, macOS and Linux after upload. GUI testing and packaged releases remain pending.
 
+### Development Challenge: Windows Smart App Control
+
+During the transition from a Python source application to a standalone executable, PyInstaller successfully generated the Windows application. However, Windows Smart App Control prevented the unsigned executable from launching.
+
+The issue was investigated using PowerShell, Authenticode signature verification, and Windows Code Integrity event logs. Events 3118, 3077, and 3033 identified the application control and signing restrictions.
+
+This experience highlighted the importance of code signing, operating system security policies, and software distribution requirements when developing cross-platform applications.
+
+The project will continue supporting source-based installation while trusted executable distribution is investigated.
+
 ## Development history
 
 The original project used SQL Server, DataGrip, PyCharm, pyodbc and Windows authentication. During development, editing a character initially created duplicate records; the edit workflow was corrected and checked against the database. The CustomTkinter redesign also required troubleshooting startup and table readability. The original portfolio records these challenges and AI-assisted development decisions.
