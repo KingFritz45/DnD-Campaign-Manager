@@ -1,0 +1,8 @@
+# D&D Campaign Manager
+# Python application dependencies
+
+# Microsoft SQL Server connectivity
+pyodbc==5.5.0
+
+# Modern graphical user interface
+customtkinter
